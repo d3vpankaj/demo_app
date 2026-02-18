@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cmd /c \"dir D:\\\\practise\\\\dailydev2 /s /b 2>&1\")",
+      "Bash(powershell -Command:*)",
+      "Bash(powershell.exe -Command \"Get-ChildItem ''D:\\\\practise\\\\dailydev2'' | ForEach-Object { $_.Name }\")",
+      "Bash(cmd /c \"mkdir D:\\\\practise\\\\dailydev2\\\\lib\\\\screens 2>nul & echo done\")",
+      "Bash(flutter pub get:*)",
+      "Bash(flutter pub:*)",
+      "Bash(findstr:*)",
+      "Bash(flutter analyze:*)",
+      "Bash(dir:*)",
+      "mcp__ide__getDiagnostics"
+    ]
+  }
+}
